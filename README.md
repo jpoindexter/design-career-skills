@@ -36,7 +36,10 @@ Most designers can do the work and can't sell it. The artifact (a case study, a 
 ```bash
 ./install.sh           # symlink every skill into ~/.claude/skills/
 ./install.sh --copy    # copy instead of symlink
+./install.sh --force   # overwrite a same-named skill that isn't ours
 SKILLS_DIR=~/.codex/skills ./install.sh   # other agents
 ```
+
+The installer never deletes a skill it didn't create. If a same-named skill already exists, it skips it with a warning (use `--force` to overwrite).
 
 MIT.

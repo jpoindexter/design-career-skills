@@ -43,3 +43,9 @@ SKILLS_DIR=~/.codex/skills ./install.sh   # other agents
 The installer never deletes a skill it didn't create. If a same-named skill already exists, it skips it with a warning (use `--force` to overwrite).
 
 MIT.
+
+## A task to try
+
+Turn a project recap into a portfolio case study. Find which outcomes have supporting artifacts and which still need evidence.
+
+Open [proof-finder](skills/proof-finder/SKILL.md).
